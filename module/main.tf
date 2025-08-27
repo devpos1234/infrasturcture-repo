@@ -6,3 +6,4 @@ module "stg420" {
   source     = "../infrastructure/storage_account"
   depends_on = [module.rg420]
 }
+# ek new module bnana tha ,,,
