@@ -7,3 +7,7 @@ module "stg420" {
   depends_on = [module.rg420]
 }
 # ek new module bnana tha ,,,
+
+module "rg422" {
+  source = "../infrastructure/resource_group"
+}
